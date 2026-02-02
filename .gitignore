@@ -1,0 +1,6 @@
+*.bin
+*.bin.md5sum
+iourc
+iourc.txt
+__pycache__/
+*.pyc
